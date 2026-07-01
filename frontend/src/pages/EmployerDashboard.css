@@ -1,0 +1,33 @@
+.employer-dashboard { padding: 40px 0 80px; }
+.dash-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 32px; }
+.dash-title { font-family: var(--font-display); font-size: 2rem; font-weight: 700; }
+.dash-subtitle { color: var(--color-text-muted); margin-top: 4px; }
+
+.dash-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+.stat-card { text-align: center; padding: 28px; }
+.stat-num { font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--color-primary); }
+.stat-name { color: var(--color-text-muted); font-size: 0.875rem; margin-top: 4px; }
+
+.dash-section-title { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; margin-bottom: 20px; }
+
+.jobs-table { border: 1px solid var(--color-border); border-radius: var(--radius); overflow: hidden; }
+.table-header {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1.5fr;
+  gap: 16px; padding: 14px 20px;
+  background: var(--color-surface-2);
+  font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--color-text-faint); font-weight: 600;
+}
+.table-row {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1.5fr;
+  gap: 16px; padding: 16px 20px;
+  align-items: center;
+  border-top: 1px solid var(--color-border);
+  transition: background var(--transition);
+}
+.table-row:hover { background: var(--color-surface); }
+.job-name { font-weight: 500; font-size: 0.9rem; }
+.job-loc { font-size: 0.75rem; color: var(--color-text-faint); margin-top: 2px; }
+.applicant-count { font-weight: 600; color: var(--color-primary); }
+.date-col { font-size: 0.8rem; color: var(--color-text-muted); }
+.action-btns { display: flex; gap: 6px; }

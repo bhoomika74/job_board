@@ -1,0 +1,34 @@
+.emp-apps-page { padding: 40px 0 80px; }
+.back-link { font-size: 0.85rem; color: var(--color-primary); display: block; margin-bottom: 8px; }
+.emp-apps-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 32px; }
+.emp-apps-title { font-family: var(--font-display); font-size: 1.8rem; font-weight: 700; }
+.emp-apps-meta { color: var(--color-text-muted); font-size: 0.9rem; margin-top: 4px; }
+
+.applicants-list { display: flex; flex-direction: column; gap: 16px; }
+.applicant-card { display: flex; flex-direction: column; gap: 16px; }
+
+.applicant-top { display: flex; gap: 16px; align-items: flex-start; }
+.applicant-avatar {
+  width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.9rem; font-weight: 700; color: white;
+}
+.applicant-info { flex: 1; }
+.applicant-name { font-weight: 600; font-size: 1rem; margin-bottom: 2px; }
+.applicant-email { color: var(--color-text-muted); font-size: 0.82rem; margin-bottom: 6px; }
+.applicant-meta { display: flex; gap: 12px; font-size: 0.78rem; color: var(--color-text-faint); margin-bottom: 8px; }
+.applicant-skills { display: flex; flex-wrap: wrap; gap: 4px; }
+.skill-tag { font-size: 0.72rem; padding: 2px 8px; border-radius: 100px; background: var(--color-surface-2); color: var(--color-text-muted); }
+
+.applicant-actions { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
+.status-select {
+  padding: 6px 12px; border-radius: var(--radius-sm);
+  background: var(--color-surface-2); border: 1px solid var(--color-border);
+  color: var(--color-text); font-size: 0.82rem; cursor: pointer;
+}
+
+.section-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-faint); margin-bottom: 8px; }
+.cover-letter-section, .notes-section { padding-top: 16px; border-top: 1px solid var(--color-border); }
+.cover-letter-text { font-size: 0.88rem; color: var(--color-text-muted); line-height: 1.7; }
+.notes-input { resize: vertical; }

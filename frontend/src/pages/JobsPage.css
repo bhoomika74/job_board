@@ -1,0 +1,60 @@
+.jobs-page { padding: 40px 0 80px; }
+.jobs-layout { display: grid; grid-template-columns: 240px 1fr; gap: 32px; align-items: start; }
+
+.filters-sidebar {
+  position: sticky; top: 80px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+.filters-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+.filters-title { font-weight: 600; font-size: 1rem; }
+.clear-btn { font-size: 0.78rem; color: var(--color-primary); transition: color var(--transition); }
+.clear-btn:hover { color: var(--color-primary-light); }
+
+.filter-group { margin-bottom: 24px; }
+.filter-option {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 0; cursor: pointer; font-size: 0.875rem;
+  color: var(--color-text-muted); transition: color var(--transition);
+}
+.filter-option:hover { color: var(--color-text); }
+.filter-option input { accent-color: var(--color-primary); }
+
+.jobs-main { min-width: 0; }
+
+.search-input-wrap {
+  position: relative;
+  display: flex; align-items: center; gap: 8px;
+}
+.search-icon-sm {
+  position: absolute; left: 14px;
+  color: var(--color-text-faint);
+}
+.jobs-search-input { padding-left: 36px; }
+.jobs-search-bar { margin-bottom: 24px; }
+
+.results-count { font-size: 0.875rem; color: var(--color-text-muted); margin-bottom: 20px; }
+.results-count strong { color: var(--color-text); }
+
+.jobs-list { display: flex; flex-direction: column; gap: 12px; }
+
+.load-more { text-align: center; margin-top: 32px; }
+
+.jobs-skeleton { display: flex; flex-direction: column; gap: 12px; }
+.skeleton-card {
+  height: 180px;
+  background: linear-gradient(90deg, var(--color-surface) 0%, var(--color-surface-2) 50%, var(--color-surface) 100%);
+  background-size: 200% 100%;
+  border-radius: var(--radius);
+  animation: pulse 1.5s ease infinite;
+}
+
+.empty-state {
+  text-align: center; padding: 80px 24px;
+  color: var(--color-text-muted);
+}
+.empty-icon { font-size: 3rem; margin-bottom: 16px; }
+.empty-state h3 { font-size: 1.2rem; color: var(--color-text); margin-bottom: 8px; }
+.empty-state p { margin-bottom: 24px; }
